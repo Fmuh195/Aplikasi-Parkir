@@ -1,0 +1,13 @@
+.welcome-hero{
+    padding-top: 80px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   background: url('../images/arra.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 890px;
+    margin-top: -10px;
+    position: relative; /* Pastikan elemen relatif untuk mengatur posisi absolute child */
+    z-index: 1; /* Pastikan elemen ini di atas pseudo element :before */
+}

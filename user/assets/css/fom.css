@@ -1,0 +1,32 @@
+.card-form {
+    max-width: 500px;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+    animation: fadeIn 0.8s ease-in-out;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.form-control, .form-select {
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 16px;
+}
+.btn-custom {
+    background: #ff4d4d;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+    width: 100%;
+}
+.btn-custom:hover {
+    background: #e60000;
+}
+.input-group-text {
+    background: #764ba2;
+    color: white;
+    border-radius: 8px 0 0 8px;
+}
